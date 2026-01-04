@@ -46,7 +46,6 @@
     category: (string-ascii 50)
   }
 )
-
 ;; Student licenses (time-based access)
 (define-map student-licenses
   { student: principal, content-id: uint }

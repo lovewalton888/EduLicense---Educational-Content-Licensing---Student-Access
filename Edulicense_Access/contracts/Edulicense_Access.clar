@@ -451,7 +451,6 @@
     (ok true)
   )
 )
-
 ;; Submit content review
 (define-public (submit-review
     (content-id uint)

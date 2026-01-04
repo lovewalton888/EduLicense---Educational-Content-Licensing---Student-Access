@@ -59,7 +59,6 @@
     last-access: uint
   }
 )
-
 ;; Educational institutions
 (define-map institutions
   { institution-id: uint }

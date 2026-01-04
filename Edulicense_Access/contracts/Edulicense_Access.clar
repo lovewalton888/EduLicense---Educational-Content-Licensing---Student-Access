@@ -491,7 +491,6 @@
     (ok true)
   )
 )
-
 ;; Update student progress
 (define-public (update-progress
     (content-id uint)

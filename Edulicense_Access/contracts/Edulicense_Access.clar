@@ -124,7 +124,6 @@
   { content-id: uint, prerequisite-id: uint }
   { required: bool }
 )
-
 ;; Student progress tracking
 (define-map student-progress
   { student: principal, content-id: uint }

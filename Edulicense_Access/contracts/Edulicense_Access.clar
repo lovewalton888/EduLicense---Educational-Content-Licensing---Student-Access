@@ -380,7 +380,6 @@
     (ok true)
   )
 )
-
 ;; Enroll student in institution
 (define-public (enroll-student 
     (student principal) 

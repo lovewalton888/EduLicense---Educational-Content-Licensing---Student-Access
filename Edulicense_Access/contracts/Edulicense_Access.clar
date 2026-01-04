@@ -291,7 +291,6 @@
     (ok true)
   )
 )
-
 ;; Verify access to content
 (define-public (verify-access (content-id uint) (current-timestamp uint))
   (let

@@ -537,7 +537,6 @@
     (ok true)
   )
 )
-
 ;; Verify institution (admin only)
 (define-public (verify-institution (institution-id uint))
   (let
